@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "falldirekt/einstieg",
+	"version": "1.0.0",
+	"title": "FallDirekt",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Ihr Einstieg bei FallDirekt: Schaltfläche, Einstieg in der Seite oder Rechner.",
+	"keywords": [ "fall", "kanzlei", "anfrage", "rechner", "mandat" ],
+	"textdomain": "falldirekt",
+	"attributes": {
+		"art": { "type": "string", "enum": [ "", "button", "inline", "rechner" ], "default": "" },
+		"rechner": { "type": "string", "enum": [ "", "bussgeld", "abfindung", "kosten" ], "default": "" },
+		"text": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

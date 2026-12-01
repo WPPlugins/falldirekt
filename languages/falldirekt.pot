@@ -1,0 +1,601 @@
+# Copyright (C) 2026 FallDirekt
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: FallDirekt 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/falldirekt\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Domain: falldirekt\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: falldirekt.php
+#: includes/class-settings-view.php:26
+#: includes/class-settings.php:43
+msgid "FallDirekt"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: falldirekt.php
+msgid "https://falldirekt.de/fuer-kanzleien"
+msgstr ""
+
+#. Description of the plugin
+#: falldirekt.php
+msgid "Zeigt den eigenen Einstieg Ihrer Kanzlei bei FallDirekt auf Ihrer Website: als Schaltfläche, direkt in der Seite, als Rechner oder als Schaltfläche am Bildschirmrand. Ohne Code kopieren, ohne Cookies vor dem Klick."
+msgstr ""
+
+#. Author URI of the plugin
+#: falldirekt.php
+msgid "https://falldirekt.de"
+msgstr ""
+
+#: includes/class-connector.php:72
+msgid "Das ist kein Verbindungscode. Er hat die Form FD-XXXX-XXXX-XXXX und steht im Kanzleiportal unter „Eigener Einstieg“ → „WordPress-Plugin“."
+msgstr ""
+
+#: includes/class-connector.php:86
+#: includes/class-connector.php:159
+#: includes/class-connector.php:170
+#: includes/class-connector.php:257
+msgid "FallDirekt ist gerade nicht erreichbar. Bitte versuchen Sie es in einigen Minuten erneut."
+msgstr ""
+
+#: includes/class-connector.php:99
+msgid "Die Antwort von FallDirekt war unvollständig. Bitte erneut verbinden."
+msgstr ""
+
+#. translators: %s: Name der Kanzlei
+#: includes/class-connector.php:133
+#, php-format
+msgid "Verbunden mit „%s“. Fügen Sie den Block „FallDirekt“ dort ein, wo die Schaltfläche erscheinen soll."
+msgstr ""
+
+#. translators: %s: Name der Kanzlei
+#: includes/class-connector.php:136
+#, php-format
+msgid "Verbunden mit „%s“. Ihre digitale Mandatsannahme erscheint jetzt auf allen Seiten Ihrer Website."
+msgstr ""
+
+#: includes/class-connector.php:155
+msgid "Nicht verbunden."
+msgstr ""
+
+#: includes/class-connector.php:166
+#: includes/class-settings-view.php:110
+msgid "Der eigene Einstieg Ihrer Kanzlei ist bei FallDirekt derzeit nicht freigeschaltet. Ihre Website zeigt deshalb nichts an."
+msgstr ""
+
+#: includes/class-connector.php:182
+msgid "Aktualisiert: Name, Farbe und Darstellung sind auf dem Stand von FallDirekt."
+msgstr ""
+
+#: includes/class-connector.php:245
+msgid "Der Verbindungscode ist ungültig, abgelaufen oder schon verwendet. Erzeugen Sie im Kanzleiportal unter „Eigener Einstieg“ → „WordPress-Plugin“ einen neuen Code."
+msgstr ""
+
+#. translators: %s: Adresse der Website
+#: includes/class-connector.php:248
+#, php-format
+msgid "Ihre Website (%s) muss per https erreichbar sein, damit Ihr Einstieg dort erscheinen darf."
+msgstr ""
+
+#: includes/class-connector.php:250
+msgid "Für Ihre Kanzlei sind schon 10 Websites freigegeben. Entfernen Sie im Kanzleiportal unter „Eigener Einstieg“ → „Websites“ eine davon und verbinden Sie dann erneut. Der Code bleibt gültig."
+msgstr ""
+
+#: includes/class-connector.php:252
+msgid "Bei FallDirekt wird gerade etwas anderes gespeichert. Bitte in einem Moment erneut verbinden."
+msgstr ""
+
+#: includes/class-connector.php:255
+msgid "Zu viele Versuche. Bitte warten Sie zehn Minuten und versuchen Sie es dann erneut."
+msgstr ""
+
+#: includes/class-options.php:66
+msgid "Fall online schildern"
+msgstr ""
+
+#: includes/class-options.php:70
+#: includes/class-options.php:247
+#: includes/class-settings.php:175
+msgid "Fall schildern"
+msgstr ""
+
+#: includes/class-options.php:72
+msgid "Rechtliche Frage? Schildern Sie Ihren Fall hier online."
+msgstr ""
+
+#: includes/class-settings-remote.php:29
+msgid "Darstellung aus FallDirekt"
+msgstr ""
+
+#: includes/class-settings-remote.php:31
+msgid "Von FallDirekt liegt noch keine Darstellung vor. Bis dahin gelten die Einstellungen unten."
+msgstr ""
+
+#: includes/class-settings-remote.php:33
+msgid "So ist die Schaltfläche Ihrer digitalen Mandatsannahme in FallDirekt eingestellt:"
+msgstr ""
+
+#: includes/class-settings-remote.php:35
+#: includes/class-settings-view.php:274
+#: blocks/einstieg/index.js:70
+msgid "Art"
+msgstr ""
+
+#: includes/class-settings-remote.php:36
+msgid "Beschriftung"
+msgstr ""
+
+#: includes/class-settings-remote.php:38
+#: includes/class-settings-view.php:163
+#: includes/class-settings-view.php:171
+msgid "Seite"
+msgstr ""
+
+#: includes/class-settings-remote.php:38
+#: includes/class-settings-view.php:170
+msgid "Links"
+msgstr ""
+
+#: includes/class-settings-remote.php:38
+#: includes/class-settings-view.php:168
+msgid "Rechts"
+msgstr ""
+
+#: includes/class-settings-remote.php:42
+msgid "Aus FallDirekt übernehmen (empfohlen)"
+msgstr ""
+
+#: includes/class-settings-remote.php:43
+msgid "Art, Beschriftung und Seite kommen dann aus FallDirekt, und Änderungen dort erscheinen ohne weiteren Schritt auf Ihrer Website. Ausgeschaltet gelten Ihre Einstellungen unten. Farbe und Name kommen immer aus FallDirekt."
+msgstr ""
+
+#: includes/class-settings-remote.php:46
+msgid "Jetzt aktualisieren"
+msgstr ""
+
+#. translators: %s: Datum und Uhrzeit
+#: includes/class-settings-remote.php:49
+#, php-format
+msgid "Zuletzt abgeglichen am %s. FallDirekt wird zweimal täglich abgefragt."
+msgstr ""
+
+#: includes/class-settings-remote.php:70
+msgid "Diese Angaben kommen aus FallDirekt. Zum Ändern schalten Sie oben „Aus FallDirekt übernehmen“ aus."
+msgstr ""
+
+#: includes/class-settings-remote.php:81
+msgid "Schaltfläche an der Stelle des Blocks „FallDirekt“"
+msgstr ""
+
+#: includes/class-settings-remote.php:83
+msgid "Fallaufnahme direkt in der Seite, an der Stelle des Blocks „FallDirekt“"
+msgstr ""
+
+#: includes/class-settings-remote.php:85
+msgid "Schaltfläche am Bildschirmrand, auf jeder Seite"
+msgstr ""
+
+#: includes/class-settings-remote.php:96
+msgid "Wechselnd: „Fall schildern“, „Schreiben fotografieren“ oder „Ersteinschätzung anfragen“"
+msgstr ""
+
+#. translators: %s: Text der Schaltfläche
+#: includes/class-settings-remote.php:99
+#, php-format
+msgid "„%s“"
+msgstr ""
+
+#: includes/class-settings-view.php:30
+msgid "Verbunden"
+msgstr ""
+
+#: includes/class-settings-view.php:30
+msgid "Nicht verbunden"
+msgstr ""
+
+#: includes/class-settings-view.php:33
+msgid "Interessenten schildern ihren Fall direkt auf Ihrer Website und laden ihr Schreiben hoch. Der Fall kommt mit Unterlagen und Kontaktdaten bei Ihrer Kanzlei an."
+msgstr ""
+
+#: includes/class-settings-view.php:46
+msgid "Verbindungscode holen"
+msgstr ""
+
+#: includes/class-settings-view.php:48
+msgid "Erledigt: Der Code aus Ihrem Download ist schon eingetragen."
+msgstr ""
+
+#: includes/class-settings-view.php:50
+msgid "Im Kanzleiportal unter „Eigener Einstieg“ → „WordPress-Plugin“ auf „Verbindungscode erzeugen“ klicken und den Code kopieren. Er gilt 30 Minuten."
+msgstr ""
+
+#: includes/class-settings-view.php:56
+#: includes/class-settings-view.php:89
+msgid "Verbinden"
+msgstr ""
+
+#: includes/class-settings-view.php:58
+msgid "Klicken Sie auf „Verbinden“. Mehr ist nicht zu tun."
+msgstr ""
+
+#: includes/class-settings-view.php:59
+msgid "Code hier einfügen und auf „Verbinden“ klicken."
+msgstr ""
+
+#: includes/class-settings-view.php:64
+msgid "Fertig"
+msgstr ""
+
+#: includes/class-settings-view.php:65
+msgid "Ihre digitale Mandatsannahme erscheint so, wie sie in FallDirekt eingestellt ist, meist als Schaltfläche am Bildschirmrand auf allen Seiten. Mehr ist nicht zu tun. Ändern können Sie die Darstellung danach hier."
+msgstr ""
+
+#: includes/class-settings-view.php:78
+msgid "Ihre Website läuft nicht über https. FallDirekt zeigt den Einstieg nur auf Websites mit https an."
+msgstr ""
+
+#: includes/class-settings-view.php:83
+msgid "Verbindungscode"
+msgstr ""
+
+#. translators: %s: Adresse der Website
+#: includes/class-settings-view.php:92
+#, php-format
+msgid "Beim Verbinden sendet WordPress den Code und die Adresse Ihrer Website (%s) an FallDirekt. Ihre Website wird damit für Ihren Einstieg freigegeben; alle Inhaber Ihrer Kanzlei erhalten eine E-Mail."
+msgstr ""
+
+#. translators: %s: Name der Kanzlei
+#: includes/class-settings-view.php:108
+#, php-format
+msgid "Verbunden mit %s"
+msgstr ""
+
+#: includes/class-settings-view.php:112
+msgid "Ihre Website zeigt die Schaltfläche am Bildschirmrand auf allen Seiten, mit wechselnder Beschriftung. Neue Fälle finden Sie im Kanzleiportal."
+msgstr ""
+
+#. translators: %s: Text der Schaltfläche
+#: includes/class-settings-view.php:115
+#, php-format
+msgid "Ihre Website zeigt die Schaltfläche „%s“ am Bildschirmrand auf allen Seiten. Neue Fälle finden Sie im Kanzleiportal."
+msgstr ""
+
+#: includes/class-settings-view.php:117
+msgid "Die Schaltfläche am Bildschirmrand ist ausgeschaltet. Ihr Einstieg erscheint dort, wo Sie den Block „FallDirekt“ oder den Shortcode einfügen."
+msgstr ""
+
+#: includes/class-settings-view.php:120
+msgid "Freigegebene Website"
+msgstr ""
+
+#: includes/class-settings-view.php:121
+msgid "Verbunden am"
+msgstr ""
+
+#: includes/class-settings-view.php:124
+msgid "Website ansehen"
+msgstr ""
+
+#. translators: %s: Adresse der Website
+#: includes/class-settings-view.php:131
+#, php-format
+msgid "Die Adresse Ihrer Website hat sich geändert (%s). Verbinden Sie bitte unten unter „Verbindung verwalten“ mit einem neuen Code, damit FallDirekt die neue Adresse freigibt."
+msgstr ""
+
+#: includes/class-settings-view.php:147
+msgid "Schaltfläche am Bildschirmrand"
+msgstr ""
+
+#: includes/class-settings-view.php:148
+msgid "Eine Schaltfläche unten in der Ecke, auf jeder Seite. Ein Klick öffnet die Fallaufnahme in einem Fenster; Besucher bleiben auf Ihrer Website."
+msgstr ""
+
+#: includes/class-settings-view.php:153
+msgid "Anzeigen"
+msgstr ""
+
+#: includes/class-settings-view.php:154
+msgid "Auf allen Seiten zeigen"
+msgstr ""
+
+#: includes/class-settings-view.php:157
+msgid "Text auf der Schaltfläche"
+msgstr ""
+
+#: includes/class-settings-view.php:175
+msgid "Abstand zum unteren Rand"
+msgstr ""
+
+#: includes/class-settings-view.php:182
+msgid "Liegt unten ein Cookie-Hinweis oder eine andere Schaltfläche, erhöhen Sie den Abstand."
+msgstr ""
+
+#: includes/class-settings-view.php:188
+msgid "Hinweis über der Schaltfläche"
+msgstr ""
+
+#: includes/class-settings-view.php:193
+msgid "Kurzen Hinweis zeigen"
+msgstr ""
+
+#: includes/class-settings-view.php:196
+msgid "Text des Hinweises"
+msgstr ""
+
+#: includes/class-settings-view.php:197
+msgid "Ein kurzer Satz, den Besucher wegklicken können."
+msgstr ""
+
+#: includes/class-settings-view.php:201
+msgid "Farbe"
+msgstr ""
+
+#: includes/class-settings-view.php:203
+msgid "Aus Ihrem Erscheinungsbild in FallDirekt. Eine Änderung dort kommt innerhalb von zwölf Stunden hier an, mit „Jetzt aktualisieren“ sofort."
+msgstr ""
+
+#: includes/class-settings-view.php:209
+msgid "Vorschau"
+msgstr ""
+
+#: includes/class-settings-view.php:217
+msgid "Vorschau. Gespeichert wird mit „Änderungen speichern“."
+msgstr ""
+
+#: includes/class-settings-view.php:230
+msgid "An einer bestimmten Stelle einbinden"
+msgstr ""
+
+#: includes/class-settings-view.php:231
+msgid "Zusätzlich zur Schaltfläche am Bildschirmrand, etwa auf einer Seite „Fall schildern“ oder neben Ihren Kontaktdaten."
+msgstr ""
+
+#: includes/class-settings-view.php:234
+msgid "Im Block-Editor"
+msgstr ""
+
+#: includes/class-settings-view.php:235
+msgid "Seite oder Beitrag bearbeiten."
+msgstr ""
+
+#. translators: %s: Name des Blocks
+#: includes/class-settings-view.php:239
+#, php-format
+msgid "Auf „+“ klicken und %s suchen."
+msgstr ""
+
+#: includes/class-settings-view.php:244
+msgid "Rechts die Art wählen: Schaltfläche, Fallaufnahme in der Seite oder Rechner."
+msgstr ""
+
+#: includes/class-settings-view.php:247
+msgid "Mit Shortcode (Classic Editor, Page-Builder)"
+msgstr ""
+
+#: includes/class-settings-view.php:249
+msgid "Schaltfläche, öffnet die Fallaufnahme über der Seite"
+msgstr ""
+
+#: includes/class-settings-view.php:250
+#: includes/class-settings-view.php:271
+msgid "Fallaufnahme direkt in der Seite"
+msgstr ""
+
+#: includes/class-settings-view.php:251
+#: includes/class-settings-view.php:276
+#: blocks/einstieg/index.js:26
+msgid "Bußgeldrechner"
+msgstr ""
+
+#: includes/class-settings-view.php:252
+#: includes/class-settings-view.php:277
+#: blocks/einstieg/index.js:27
+msgid "Abfindungsrechner"
+msgstr ""
+
+#: includes/class-settings-view.php:253
+#: includes/class-settings-view.php:278
+#: blocks/einstieg/index.js:28
+msgid "Kostenrechner"
+msgstr ""
+
+#: includes/class-settings-view.php:261
+msgid "Kopieren"
+msgstr ""
+
+#: includes/class-settings-view.php:266
+msgid "Voreinstellung für Block und Shortcode"
+msgstr ""
+
+#: includes/class-settings-view.php:270
+msgid "Schaltfläche (öffnet die Fallaufnahme über der Seite)"
+msgstr ""
+
+#: includes/class-settings-view.php:272
+#: includes/class-settings-view.php:280
+#: blocks/einstieg/index.js:23
+#: blocks/einstieg/index.js:80
+msgid "Rechner"
+msgstr ""
+
+#: includes/class-settings-view.php:282
+#: blocks/einstieg/index.js:90
+msgid "Text der Schaltfläche"
+msgstr ""
+
+#: includes/class-settings-view.php:297
+msgid "Fallaufnahme über FallDirekt"
+msgstr ""
+
+#: includes/class-settings-view.php:299
+msgid "Hinweis für Ihre Datenschutzerklärung"
+msgstr ""
+
+#: includes/class-settings-view.php:300
+msgid "Entwurf, bitte von Ihrem Datenschutzbeauftragten prüfen lassen. Bindet Ihre Website FallDirekt ein, baut der Browser Ihrer Besucher eine Verbindung zu FallDirekt auf. Ein Mustertext:"
+msgstr ""
+
+#: includes/class-settings-view.php:301
+msgid "Mustertext"
+msgstr ""
+
+#: includes/class-settings-view.php:302
+msgid "Mustertext kopieren"
+msgstr ""
+
+#: includes/class-settings-view.php:311
+msgid "Verbindung verwalten"
+msgstr ""
+
+#: includes/class-settings-view.php:312
+msgid "Mit neuem Code verbinden"
+msgstr ""
+
+#: includes/class-settings-view.php:313
+msgid "Nötig, wenn sich die Adresse Ihrer Website geändert hat oder die Verbindung im Kanzleiportal getrennt wurde."
+msgstr ""
+
+#: includes/class-settings-view.php:315
+msgid "Verbindung entfernen"
+msgstr ""
+
+#: includes/class-settings-view.php:319
+msgid "Die Website zeigt den Einstieg dann nicht mehr. Die Freigabe bei FallDirekt trennen Sie im Kanzleiportal."
+msgstr ""
+
+#: includes/class-settings-view.php:320
+msgid "Verbindung in WordPress entfernen"
+msgstr ""
+
+#: includes/class-settings-view.php:335
+msgid "Kanzleiportal öffnen"
+msgstr ""
+
+#: includes/class-settings-view.php:346
+msgid "erledigt"
+msgstr ""
+
+#: includes/class-settings-view.php:347
+msgid "jetzt"
+msgstr ""
+
+#: includes/class-settings-view.php:348
+msgid "danach"
+msgstr ""
+
+#. translators: 1: Nummer des Schritts, 2: Zustand
+#: includes/class-settings-view.php:355
+#, php-format
+msgid "Schritt %1$d, %2$s:"
+msgstr ""
+
+#: includes/class-settings.php:70
+msgid "Einstellungen"
+msgstr ""
+
+#: includes/class-settings.php:84
+msgid "FallDirekt ist installiert. Noch ein Schritt: mit Ihrer Kanzlei verbinden."
+msgstr ""
+
+#: includes/class-settings.php:86
+#: blocks/einstieg/index.js:117
+msgid "Jetzt verbinden"
+msgstr ""
+
+#: includes/class-settings.php:108
+msgid "Die Verbindung ist in WordPress entfernt; Ihre Website zeigt den Einstieg nicht mehr. Trennen Sie die Website auch im Kanzleiportal unter „Eigener Einstieg“ → „WordPress-Plugin“."
+msgstr ""
+
+#: includes/class-settings.php:129
+msgid "Dafür fehlt Ihnen die Berechtigung."
+msgstr ""
+
+#: includes/class-settings.php:174
+msgid "Kopiert"
+msgstr ""
+
+#: includes/class-settings.php:216
+msgid "Änderungen speichern"
+msgstr ""
+
+#: includes/class-settings.php:228
+msgid "Auf unserer Website zeigen wir unten in der Ecke einen Knopf, über den Sie Ihren Fall über FallDirekt an uns senden können (Anbieter: siehe Impressum unter https://falldirekt.de/impressum). Damit der Knopf erscheint, lädt Ihr Browser beim Aufruf einer Seite ein Skript von falldirekt.de, ohne Cookies und ohne Angabe der aufgerufenen Seite; technisch erhält FallDirekt dabei Ihre IP-Adresse, den Zeitpunkt und die Browserkennung. Weitere Verbindungen zu FallDirekt entstehen erst, wenn Sie auf den Knopf klicken: Dann öffnet sich die Fallaufnahme von FallDirekt in einem Fenster auf unserer Seite, und FallDirekt setzt technisch notwendige Cookies, die einen begonnenen Fall Ihrem Gerät zuordnen. Ihre Angaben und Unterlagen erhalten wir nach dem Absenden; wie FallDirekt sie verarbeitet, lesen Sie unter https://falldirekt.de/datenschutz. Rechtsgrundlage der Einbindung ist unser berechtigtes Interesse an einer einfachen und sicheren Kontaktaufnahme für Mandatsanfragen (Art. 6 Abs. 1 lit. f DSGVO); für die Übermittlung Ihres Falls an uns holt FallDirekt Ihre Einwilligung ein."
+msgstr ""
+
+#: includes/class-settings.php:235
+msgid "Auf unserer Website binden wir die Fallaufnahme von FallDirekt ein (Anbieter: siehe Impressum unter https://falldirekt.de/impressum). Beim Aufruf einer Seite mit dieser Einbindung lädt Ihr Browser ein Skript von falldirekt.de. Dabei werden technisch notwendige Verbindungsdaten (IP-Adresse, Zeitpunkt, aufgerufene Seite, Browserkennung) an FallDirekt übermittelt. Cookies setzt FallDirekt erst, wenn Sie die Fallaufnahme starten; sie sind technisch notwendig und ordnen einen begonnenen Fall Ihrem Gerät zu. Ihre Angaben und Unterlagen erhalten wir nach dem Absenden; wie FallDirekt sie verarbeitet, lesen Sie unter https://falldirekt.de/datenschutz. Rechtsgrundlage der Einbindung ist unser berechtigtes Interesse an einer einfachen und sicheren Kontaktaufnahme für Mandatsanfragen (Art. 6 Abs. 1 lit. f DSGVO); für die Übermittlung Ihres Falls an uns holt FallDirekt Ihre Einwilligung ein."
+msgstr ""
+
+#: blocks/einstieg/index.js:21
+msgid "Schaltfläche"
+msgstr ""
+
+#: blocks/einstieg/index.js:22
+msgid "Einstieg in der Seite"
+msgstr ""
+
+#. translators: %s: Beschriftung der Schaltfläche
+#: blocks/einstieg/index.js:58
+#, js-format
+msgid "Schaltfläche „%s“"
+msgstr ""
+
+#: blocks/einstieg/index.js:68
+msgid "Einstieg"
+msgstr ""
+
+#: blocks/einstieg/index.js:72
+#: blocks/einstieg/index.js:82
+msgid "Wie in den Einstellungen"
+msgstr ""
+
+#: blocks/einstieg/index.js:91
+msgid "Leer lassen für den Text aus den Einstellungen. Höchstens 32 Zeichen."
+msgstr ""
+
+#: blocks/einstieg/index.js:114
+msgid "Noch nicht verbunden. Bis zur Verbindung zeigt dieser Block auf der Website nichts an."
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block title"
+msgid "FallDirekt"
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block description"
+msgid "Ihr Einstieg bei FallDirekt: Schaltfläche, Einstieg in der Seite oder Rechner."
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block keyword"
+msgid "fall"
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block keyword"
+msgid "kanzlei"
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block keyword"
+msgid "anfrage"
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block keyword"
+msgid "rechner"
+msgstr ""
+
+#: blocks/einstieg/block.json
+msgctxt "block keyword"
+msgid "mandat"
+msgstr ""

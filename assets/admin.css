@@ -1,0 +1,451 @@
+/* FallDirekt: Einstellungsseite (nur „Einstellungen → FallDirekt“). Farben aus dem WordPress-Admin, Petrol als Akzent. */
+.falldirekt-settings {
+	--fd-petrol: #1b5b5e;
+	--fd-ok: #00a32a;
+	--fd-line: #dcdcde;
+	--fd-soft: #f6f7f7;
+	max-width: 1080px;
+}
+
+.falldirekt-settings .fd-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-top: 8px;
+}
+
+.falldirekt-settings .fd-head h1 {
+	padding: 0;
+	margin: 0;
+	font-size: 26px;
+}
+
+.fd-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 12px;
+	border-radius: 999px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.fd-status::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentColor;
+}
+
+.fd-status--on {
+	background: #edfaef;
+	color: #007017;
+}
+
+.fd-status--off {
+	background: #fcf9e8;
+	color: #8a6100;
+}
+
+.falldirekt-settings .fd-lead {
+	max-width: 680px;
+	margin: 8px 0 20px;
+	color: #50575e;
+	font-size: 15px;
+}
+
+/* Schritte ohne Verbindung */
+.fd-steps {
+	display: grid;
+	gap: 12px;
+	max-width: 760px;
+	padding: 0;
+	margin: 0 0 24px;
+	list-style: none;
+}
+
+.fd-step {
+	display: grid;
+	grid-template-columns: 40px 1fr;
+	gap: 16px;
+	padding: 20px;
+	margin: 0;
+	border: 1px solid var(--fd-line);
+	border-radius: 10px;
+	background: #fff;
+}
+
+.fd-step h2 {
+	margin: 6px 0 6px;
+	font-size: 16px;
+}
+
+.fd-step p {
+	margin: 0 0 12px;
+}
+
+.fd-step__num {
+	display: grid;
+	place-items: center;
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	background: var(--fd-soft);
+	color: #50575e;
+	font-weight: 700;
+	font-size: 15px;
+}
+
+.fd-step.is-current {
+	border-color: var(--fd-petrol);
+	box-shadow: 0 0 0 1px var(--fd-petrol);
+}
+
+.fd-step.is-current .fd-step__num {
+	background: var(--fd-petrol);
+	color: #fff;
+}
+
+.fd-step.is-done .fd-step__num {
+	background: var(--fd-ok);
+	color: #fff;
+}
+
+.fd-step.is-todo {
+	background: var(--fd-soft);
+}
+
+.fd-step.is-todo h2,
+.fd-step.is-todo p {
+	color: #50575e;
+}
+
+.fd-connect label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.fd-connect__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.fd-connect__row input.code {
+	min-height: 40px;
+	font-size: 16px;
+	letter-spacing: 0.04em;
+}
+
+.fd-connect .description {
+	margin-top: 10px;
+}
+
+/* Karten mit Verbindung */
+.fd-card {
+	padding: 20px 24px;
+	margin: 0 0 16px;
+	border: 1px solid var(--fd-line);
+	border-radius: 10px;
+	background: #fff;
+}
+
+.fd-card > h2,
+.fd-details summary h2 {
+	margin: 0 0 6px;
+	font-size: 17px;
+}
+
+.fd-card h3 {
+	margin: 20px 0 8px;
+	font-size: 14px;
+}
+
+.fd-card .form-table th {
+	width: 190px;
+}
+
+.fd-card--status {
+	border-color: #68de7c;
+	background: #f6fdf7;
+}
+
+.fd-card--warn {
+	border-color: #f0c33c;
+	background: #fcf9e8;
+}
+
+.fd-status-card {
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+}
+
+.fd-status-card__body {
+	flex: 1;
+	min-width: 0;
+}
+
+.fd-status-card h2 {
+	margin: 4px 0 6px;
+	font-size: 18px;
+}
+
+.fd-check {
+	flex: none;
+	display: grid;
+	place-items: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: var(--fd-ok);
+	color: #fff;
+	font-size: 20px;
+	font-weight: 700;
+}
+
+.fd-card--warn .fd-check {
+	background: #dba617;
+}
+
+.fd-facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 32px;
+	margin: 12px 0;
+}
+
+.fd-facts dt {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.fd-facts dd {
+	margin: 2px 0 0;
+}
+
+.fd-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0 0;
+}
+
+.fd-split {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 24px;
+	align-items: start;
+}
+
+.fd-split--even {
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+@media (max-width: 960px) {
+	.fd-split,
+	.fd-split--even {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.fd-swatch {
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	margin-right: 4px;
+	border-radius: 4px;
+	vertical-align: -3px;
+}
+
+/* Vorschau des schwebenden Knopfs */
+.fd-preview {
+	margin: 16px 0 0;
+}
+
+.fd-preview figcaption {
+	margin-top: 8px;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.fd-preview__window {
+	position: relative;
+	height: 260px;
+	overflow: hidden;
+	border: 1px solid var(--fd-line);
+	border-radius: 10px;
+	background: #fff;
+}
+
+.fd-preview__bar {
+	display: flex;
+	gap: 5px;
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--fd-line);
+	background: var(--fd-soft);
+}
+
+.fd-preview__bar span {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #c3c4c7;
+}
+
+.fd-preview__page {
+	display: grid;
+	gap: 8px;
+	padding: 16px;
+}
+
+.fd-preview__page i {
+	display: block;
+	height: 8px;
+	border-radius: 4px;
+	background: #f0f0f1;
+}
+
+.fd-preview__page i:first-child {
+	width: 60%;
+	height: 14px;
+	background: #dcdcde;
+}
+
+.fd-preview__page i:nth-child(3) {
+	width: 80%;
+}
+
+.fd-preview__stack {
+	position: absolute;
+	right: 12px;
+	bottom: 12px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 6px;
+	max-width: calc(100% - 24px);
+}
+
+.fd-preview__window[data-side="left"] .fd-preview__stack {
+	right: auto;
+	left: 12px;
+	align-items: flex-start;
+}
+
+.fd-preview__window[data-off] .fd-preview__stack {
+	opacity: 0.25;
+}
+
+.fd-preview__hint {
+	max-width: 200px;
+	padding: 6px 10px;
+	margin: 0;
+	border: 1px solid var(--fd-line);
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+	font-size: 11px;
+	line-height: 1.4;
+}
+
+.fd-preview__hint[hidden] {
+	display: none;
+}
+
+.fd-preview__bubble {
+	max-width: 100%;
+	overflow: hidden;
+	padding: 8px 14px;
+	border-radius: 999px;
+	box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25);
+	color: #fff;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+/* Block und Shortcode */
+.fd-how ol {
+	margin-left: 1.4em;
+}
+
+.fd-codes {
+	display: grid;
+	gap: 8px;
+	margin: 0;
+}
+
+.fd-codes li {
+	display: grid;
+	gap: 4px;
+	margin: 0;
+}
+
+.fd-codes li > span:first-child {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.fd-code {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+}
+
+.fd-code code {
+	padding: 4px 8px;
+	border-radius: 4px;
+}
+
+.fd-save {
+	margin: 0 0 16px;
+}
+
+/* Eingeklappte Karten */
+.fd-details summary {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+	list-style: none;
+}
+
+.fd-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.fd-details summary::before {
+	content: "▸";
+	color: #50575e;
+}
+
+.fd-details[open] summary::before {
+	content: "▾";
+}
+
+.fd-details summary h2 {
+	margin: 0;
+}
+
+.fd-details[open] summary {
+	margin-bottom: 8px;
+}
+
+/* Darstellung aus FallDirekt: Hinweis über gesperrten Feldern. */
+.falldirekt-settings .fd-follow-note {
+	margin: 0 0 12px;
+	padding: 8px 12px;
+	border-left: 3px solid #2271b1;
+	background: #f0f6fc;
+}
+
+.falldirekt-settings .fd-follow-note[hidden] {
+	display: none;
+}
